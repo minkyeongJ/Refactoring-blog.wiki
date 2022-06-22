@@ -47,3 +47,27 @@
          └── <footer/>
     
 ```
+1.3 post-view.html 구조
+```
+── index.html
+    ├── <head/>
+    │    ├── reset.css
+    │    ├── font
+    │    ├── layout
+    │    └── component
+    └── <body/>
+         ├── <header/>
+         │    ├── <로그인/>
+         │    └── <로그아웃/>
+         ├── <banner/>
+         ├── <post view/>
+         │    └── <posts/>
+         │         ├── <author/>
+         │         ├── <category/>
+         │         ├── <title-wrap/>
+         │         ├── <view-contents/>
+         │         └── <btn-group/>
+         │    
+         └── <footer/>
+    
+```
