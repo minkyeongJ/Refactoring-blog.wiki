@@ -14,17 +14,17 @@ posts
   ├── mainBg
   ├── category
   ├── profileImg
-  └── contents
-       ├── {}
-       │    ├── type : p
-       │    └── text : 글
-       ├── {}
-       │    ├── type : 태그
-       │    └── src : img
-       ├── {}
-       │    ├── type : p
-       │    └── text : 글
-       ├── userName
-       └── created
+  ├── contents
+  │    ├── {}
+  │    │    ├── type : p
+  │    │    └── text : 글
+  │    ├── {}
+  │    │    ├── type : 태그
+  │    │    └── src : img
+  │    └── {}
+  │         ├── type : p
+  │         └── text : 글
+  ├── userName
+  └── created
 
 ```
