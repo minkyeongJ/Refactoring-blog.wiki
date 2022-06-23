@@ -15,13 +15,16 @@ posts
   ├── category
   ├── profileImg
   └── contents
-       ├── type : p
-       └── text : 글
-       ├── type : 태그
-       └── src : img
-       ├── type : p
-       └── text : 글
-       └── userName
+       ├── {}
+       │    ├── type : p
+       │    └── text : 글
+       ├── {}
+       │    ├── type : 태그
+       │    └── src : img
+       ├── {}
+       │    ├── type : p
+       │    └── text : 글
+       ├── userName
        └── created
 
 ```
