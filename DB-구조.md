@@ -35,7 +35,7 @@ users
   ├── email
   ├── profileImg
   ├── name
-  ├── iduserInfo
+  ├── userInfo
   ├── category : []
   └── sns : {}
 ```
