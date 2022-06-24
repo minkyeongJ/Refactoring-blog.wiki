@@ -28,3 +28,14 @@ posts
   └── created
 
 ```
+3. users
+```
+users
+  ├── id
+  ├── email
+  ├── profileImg
+  ├── name
+  ├── iduserInfo
+  ├── category : []
+  └── sns : {}
+```
