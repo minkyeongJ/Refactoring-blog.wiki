@@ -1,11 +1,11 @@
-1. blog
+# blog
 ```
 blog
   ├── mainTitle
   ├── subTitle
   └── description
 ```
-2. posts
+# posts
 ```
 posts
   ├── id
@@ -28,7 +28,7 @@ posts
   └── created
 
 ```
-3. users
+# users
 ```
 users
   ├── id
